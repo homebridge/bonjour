@@ -12,6 +12,7 @@ All notable changes to `@homebridge/bonjour` will be documented in this file. Th
 ### Changes
 
 - test(types): find tsc through `package.json`
+- chore(deps): dependency updates
 
 ## v3.11.1 (2026-11-27)
 
