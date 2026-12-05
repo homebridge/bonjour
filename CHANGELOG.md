@@ -2,7 +2,7 @@
 
 All notable changes to `@homebridge/bonjour` will be documented in this file. This project tries to adhere to [Semantic Versioning](http://semver.org/).
 
-## v4.0.0 (Pending Release)
+## v4.0.0 (2026-12-05)
 
 ### Breaking Changes
 
