@@ -2,7 +2,13 @@
 
 All notable changes to `bonjour-hap` will be documented in this file. This project tries to adhere to [Semantic Versioning](http://semver.org/).
 
-## v3.11.1 (Pending Release)
+## v3.11.2 (Pending Release)
+
+### Changes
+
+- test(types): find tsc through `package.json`
+
+## v3.11.1 (2026-11-27)
 
 ### Changes
 

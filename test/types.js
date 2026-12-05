@@ -4,7 +4,7 @@ const path = require('path')
 const { execFileSync } = require('child_process')
 const test = require('tape')
 
-const tsc = require.resolve('typescript/bin/tsc')
+const tsc = path.join(path.dirname(require.resolve('typescript/package.json')), 'bin', 'tsc')
 
 // index.d.ts must describe `module.exports = Bonjour` for both kinds of TypeScript consumer
 for (const kind of ['esm', 'cjs']) {
