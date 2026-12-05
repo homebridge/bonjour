@@ -19,7 +19,7 @@ function Bonjour (opts) {
     if (this.listenerCount('error') > 0) {
       this.emit('error', err)
     } else {
-      console.warn('bonjour-hap:', err.message || err)
+      console.warn('@homebridge/bonjour:', err.message || err)
     }
   })
 }

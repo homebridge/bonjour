@@ -815,7 +815,7 @@ const clashNetwork = function (opts) {
   return server
 }
 
-// bonjour-hap unrefs its timers, so a test waiting on the probe has to keep the
+// this library unrefs its timers, so a test waiting on the probe has to keep the
 // process alive itself or it exits before the probe runs
 const keepAlive = function (t) {
   const timer = setInterval(function () {}, 1000)
@@ -1443,7 +1443,7 @@ tape('Bonjour logs a network error when there is no error listener', function (t
 
     t.doesNotThrow(function () { bonjour._server.emit('error', new Error('socket trouble')) }, 'not thrown')
     console.warn = warn
-    t.deepEqual(warnings, ['bonjour-hap: socket trouble'], 'logged once, with the library name')
+    t.deepEqual(warnings, ['@homebridge/bonjour: socket trouble'], 'logged once, with the library name')
     bonjour.destroy(function () { t.end() })
   })
 })

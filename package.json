@@ -1,5 +1,5 @@
 {
-  "name": "bonjour-hap",
+  "name": "@homebridge/bonjour",
   "version": "3.11.1",
   "description": "A Bonjour/Zeroconf implementation in pure JavaScript (for HAP)",
   "main": "index.js",

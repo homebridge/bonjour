@@ -1,8 +1,13 @@
 # Change Log
 
-All notable changes to `bonjour-hap` will be documented in this file. This project tries to adhere to [Semantic Versioning](http://semver.org/).
+All notable changes to `@homebridge/bonjour` will be documented in this file. This project tries to adhere to [Semantic Versioning](http://semver.org/).
 
-## v3.11.2 (Pending Release)
+## v4.0.0 (Pending Release)
+
+### Breaking Changes
+
+- ⚠️ feat!: republish as `@homebridge/bonjour`
+  - earlier versions were published as `bonjour-hap`
 
 ### Changes
 

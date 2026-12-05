@@ -3,11 +3,11 @@
 </p>
 <span align="center">
   
-# bonjour-hap
+# @homebridge/bonjour
   
-  <a href="https://www.npmjs.com/package/bonjour-hap"><img title="npm version" src="https://badgen.net/npm/v/bonjour-hap" ></a>
-  <a href="https://www.npmjs.com/package/bonjour-hap/v/beta"><img title="npm version beta" src="https://badgen.net/npm/v/bonjour-hap/beta" ></a>
-  <a href="https://www.npmjs.com/package/bonjour-hap"><img title="npm downloads" src="https://badgen.net/npm/dt/bonjour-hap" ></a>
+  <a href="https://www.npmjs.com/package/@homebridge/bonjour"><img title="npm version" src="https://badgen.net/npm/v/@homebridge/bonjour" ></a>
+  <a href="https://www.npmjs.com/package/@homebridge/bonjour/v/beta"><img title="npm version beta" src="https://badgen.net/npm/v/@homebridge/bonjour/beta" ></a>
+  <a href="https://www.npmjs.com/package/@homebridge/bonjour"><img title="npm downloads" src="https://badgen.net/npm/dt/@homebridge/bonjour" ></a>
   <a href="https://github.com/homebridge/bonjour/actions/workflows/build.yml"><img title="Node Build" src="https://github.com/homebridge/bonjour/actions/workflows/build.yml/badge.svg" ></a>
   <a href='https://coveralls.io/github/homebridge/bonjour?branch=latest'><img src='https://coveralls.io/repos/github/homebridge/bonjour/badge.svg?branch=latest' alt='Coverage Status' /></a>
 
@@ -19,27 +19,29 @@ multicast DNS.
 
 ## Notice
 
-`bonjour-hap` is maintained by the Homebridge team for
+`@homebridge/bonjour` is maintained by the Homebridge team for
 [HAP-NodeJS](https://github.com/homebridge/HAP-NodeJS), where it is one of the advertisers that can be chosen.
 It was the only one in versions prior to v0.8.0.
+
+Versions before v4.0.0 were published as [`bonjour-hap`](https://www.npmjs.com/package/bonjour-hap).
 
 For new projects, the [ciao](https://github.com/homebridge/ciao) library is preferred. It is the default advertiser
 in `HAP-NodeJS` since v0.8.0, and closely follows RFC 6762 (mDNS) and RFC 6763 (DNS-SD).
 
-`bonjour-hap` does not fully implement those RFCs: for example it has no tiebreaking when two devices ask for the
+This library does not fully implement those RFCs: for example it has no tiebreaking when two devices ask for the
 same name at the same moment, and it does not pick a new name when the one it was given is taken. Bugs are fixed, but the code should not be
 taken as a reference for how mDNS should work.
 
 ## Installation
 
 ```
-npm install bonjour-hap
+npm install @homebridge/bonjour
 ```
 
 ## Usage
 
 ```js
-var bonjour = require('bonjour-hap')()
+var bonjour = require('@homebridge/bonjour')()
 
 // advertise an HTTP server on port 3000
 bonjour.publish({ name: 'My Web Server', type: 'http', port: 3000 })
@@ -55,7 +57,7 @@ bonjour.find({ type: 'http' }, function (service) {
 ### Initializing
 
 ```js
-var bonjour = require('bonjour-hap')([options])
+var bonjour = require('@homebridge/bonjour')([options])
 ```
 
 The `options` are optional and will be used when initializing the
